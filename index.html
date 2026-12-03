@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Quiz Harry Potter</title>
+    <!-- Conecta o CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="card">
+        <h1>Quiz de Hogwarts</h1>
+        <p>Pontos: <span id="pontos">0</span></p>
+        <img id="foto-personagem" src="" alt="Personagem">
+        <h2 id="nome-personagem">Carregando...</h2>
+        <p>De qual casa é este personagem?</p>
+        
+        <div class="botoes">
+            <button class="gryffindor" onclick="verificarResposta('Gryffindor')">Grifinória</button>
+            <button class="slytherin" onclick="verificarResposta('Slytherin')">Sonserina</button>
+            <button class="ravenclaw" onclick="verificarResposta('Ravenclaw')">Corvinal</button>
+            <button class="hufflepuff" onclick="verificarResposta('Hufflepuff')">Lufa-Lufa</button>
+        </div>
+        <p id="feedback"></p>
+    </div>
+
+    <!-- Conecta o JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
